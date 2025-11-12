@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hooking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="korvonal">
+    <h1>Hooking</h1>
+    <form method="get">
+        <legend>Megrendelő</legend>
+        <fieldset>
+            <label for="csalad_nev">Vezeténév</label>
+            <input id="csalad" name="csalad" type="text" placeholder="Családi név">
+            <label for="kereszt_nev">Keresztnév</label>
+            <input id="kereszt" name="kereszt" type="text" placeholder="Keresztnév"><br>
+            <label>Neme</label>
+            <input value="ferfi" name="ferfi" type="radio">
+            <label for="ferfi">Férfi</label>
+            <input value="no" name="no" type="radio">
+            <label for="no">Nő</label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <label for="erkezes_datum">Érkezés dátuma</label>
+            <input id="erkezes" name="erkezes" type="date"><br>
+            <label for="ejszakak_szama">Éjszakák száma</label>
+            <input type="range" name="ejszakak_szama" min="1" max="7" value="5"><br>
+            <label for="etkezes">Étkezés</label>
+            <select name="etkezes" id="etkezes">
+                <option value="nincs">nincs</option>
+                <option value="reggeli" selected>reggeli</option>
+                <option value="félpanzió">félpanzió</option>
+                <option value="teljes ellátás">ellátás</option>
+            </select><br>
+            <label for="szolgaltatasok">Szolgáltatások:</label>
+            <input id="transzfer" name="transzfer" type="checkbox">
+            <label for="transzfer">transzfer</label>
+            <input id="kesei_etkezes" name="kesei_etkezes" type="checkbox">
+            <label for="kesei_etkezes">kései étkezés</label>
+            <input id="korai_tavozas" name="korai_tavozas" type="checkbox">
+            <label for="korai_tavozas">korai távozás</label>
+        </fieldset>
+        <br>
+        <input name="submit" id="submit" type="submit" value="Elküld">
+    </form>
+    </div>
+</body>
+</html>
